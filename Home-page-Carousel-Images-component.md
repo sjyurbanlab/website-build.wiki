@@ -3,7 +3,7 @@ The carousel images component is a carousel of images, each tagged with a title.
 > /src/assets/data/home/carousel-images.json
 
 Content that can be updated
-- the carousel images
+- carousel images
 
 ```
 {

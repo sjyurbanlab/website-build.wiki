@@ -3,8 +3,8 @@ The home introduction component is the group of 3 images rendered as the first m
 > /src/assets/data/home/introduction.json
 
 Content that can be updated
-- the 3 text boxes, including the title and text body
-- the 3 images
+- 3 text boxes, including the title and text body
+- 3 images
 
 ### textBodies
 ```

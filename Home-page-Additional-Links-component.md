@@ -1,4 +1,4 @@
-The carousel images component is a carousel of images, each tagged with a title.
+The additional links component is group of links that supplement more information to the website. Links to research profiles on other sites should be put here.
 
 > /src/assets/data/home/additional-links.json
 

@@ -1,4 +1,4 @@
-The home introduction component is the group of 3 images rendered as the first major piece of content viewable on the site home page.
+The home introduction component is the group of 3 images, and text bodies rendered as the first major piece of content viewable on the site's home page.
 
 > /src/assets/data/home/introduction.json
 

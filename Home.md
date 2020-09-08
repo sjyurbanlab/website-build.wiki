@@ -24,4 +24,6 @@ numeric data like `2` and `3.4`
 
 logical data like `true` or `false`
 
-4. 
+4. `<date>`
+
+date data in the form of a string like `"2020-09-05T14:42:23.500Z"` in UTC time (equivalent to `GMT+8 5th September 2020 10:42:23.500pm`)

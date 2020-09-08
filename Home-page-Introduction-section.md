@@ -10,15 +10,15 @@ Content that can be updated
 ```
 "textBodies": {
   "textBody1": {
-    "title": <string> // "Our Lab"
+    "title": <string>, // "Our Lab"
     "body": <string> // "Welcome to the ..."
   },
   "textBody2": {
-    "title": <string> // "Our Mission"
+    "title": <string>, // "Our Mission"
     "body": <string> // "Rapid urbanisation ..."
   },
   "textBody3": {
-    "title": <string> // "Our Lab"
+    "title": <string>, // "Our Lab"
     "body": <string> // "We aim to foster ..."
   },
 }
@@ -28,8 +28,8 @@ Content that can be updated
 This refers to the 3 images that appear as a set of photo collage.
 ```
 "images": {
-  "image1": <string> // "https://sjhttps://sjyurbanlab.github.io/website-assets/home/introduction/hong-kong-day.jpg"
-  "image2": <string>
+  "image1": <string>, // "https://sjhttps://sjyurbanlab.github.io/website-assets/home/introduction/hong-kong-day.jpg"
+  "image2": <string>,
   "image3": <string>
 }
 ```

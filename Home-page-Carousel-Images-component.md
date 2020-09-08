@@ -12,7 +12,7 @@ Content that can be updated
     "title": <string> // "Awesome title"
   },
   "2": {
-    ... // same as above
+    // same as above
   },
   // as many as needed
 }

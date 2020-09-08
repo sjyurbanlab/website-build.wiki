@@ -27,3 +27,5 @@ logical data like `true` or `false`
 4. `<date>`
 
 date data in the form of a string like `"2020-09-05T14:42:23.500Z"` in UTC time (equivalent to `GMT+8 5th September 2020 10:42:23.500pm`)
+
+In the ensuing documentation for all of the components using `json` for data, `<string>` means that the value is a mandatory string type, and `<optional-string>` (prefixed by `optional`) means that the value is a string type, but the entire key in the `json` can be omitted as it is optional.

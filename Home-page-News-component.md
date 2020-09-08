@@ -3,7 +3,7 @@ The news component is scrollable section of short news articles with a title, co
 > /src/assets/data/home/news.json
 
 Content that can be updated
-- the news
+- news
 
 ```
 {

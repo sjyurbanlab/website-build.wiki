@@ -1,0 +1,1 @@
+This is a compilation of the API of every available react component that can be used in writing `mdx` pages. Pay close attention to the data type, and `<optional>` keywords while using any of these components.

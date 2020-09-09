@@ -49,7 +49,7 @@ Content that can be updated
 ```
 // member-groups.json file
 {
-  "Key Research Members: {
+  "Key Research Members: { // group name (this name will be rendered as a subtitle on the page)
     "1": { // unique id
       "avatar": <string>, // "https://sjyurbanlab.github.io/website-assets/members/dachuanshi/profile.jpg" (profile picture)
       "firstName": <string>, // "Dachuan",
@@ -62,7 +62,42 @@ Content that can be updated
       "affiliationPeriodStart": "2020-06-30T16:00:00.000Z",
       "affiliationPeriodEnd": "2024-06-30T10:00:00.000Z",
       "cv": "https://sjyurbanlab.github.io/website-assets/members/dachuanshi/cv.pdf"
-    }
-  }
+    },
+    "2": {
+      // same as above
+    },
+    // as many as needed
+  },
+  "Research Assistants": { // group name
+    "1": {
+      // same as above
+    },
+    // as many as needed
+  },
+  // as many as needed
 }
+```
+
+### Other members
+```mdx
+// OtherMembers.mdx
+<SubTitle>Other Affiliated Members</SubTitle>
+
+**MSc dissertation supervision:**
+
+[1] Cheng KH, Sustainable urban planning for cooler cities. (Ongoing)
+
+[2] Lam MH, Green roof design for better building energy efficiency. (Ongoing)
+
+[3] Lo CL, Green building design to enhance energy efficiency. (Ongoing)
+
+[4] Lam CP, Green building operation to enhance energy efficiency (Ongoing).
+
+[5] Lin HH, Impact of climate change on building cooling load in Hong Kong (Ongoing)
+
+[6] Yang XY, Energy consumption of clothes dryers and dehumidifiers in Hong Kong (Ongoing)
+
+**Capstone project supervision:**
+
+[1] Au KY, Dung CH, Tse YY, Simulation of facial mask leakage using computational fluid dynamics models. (Ongoing)​
 ```

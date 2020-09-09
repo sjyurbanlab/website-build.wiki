@@ -42,6 +42,10 @@ Content that can be updated
         ],
       }
     ]
-  }
+  },
+  "2": { // unique id
+    // same as above
+  },
+  // as many as needed
 }
 ```

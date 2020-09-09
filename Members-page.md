@@ -56,13 +56,14 @@ Content that can be updated
       "avatar": <string>, // "https://sjyurbanlab.github.io/website-assets/members/dachuanshi/profile.jpg" (profile picture)
       "firstName": <string>, // "Dachuan"
       "lastName": <string>, //"Shi"
+      "salutation": <optional-string>, // "Ir."
       "position": <string>, // "PhD Student"
       "email": <string>, // "shidc26@connect.hku.hk"
       "introduction": [
         array of <string>
         // "Dachuan became a Ph.D. student ..."
       ],
-      "affiliationPeriodStart": <date>, // "2020-06-30T16:00:00.000Z"
+      "affiliationPeriodStart": <optional-date>, // "2020-06-30T16:00:00.000Z"
       "affiliationPeriodEnd": <optional-date>, // "2024-06-30T10:00:00.000Z",
       "cv": <optional-string> // "https://sjyurbanlab.github.io/website-assets/members/dachuanshi/cv.pdf"
     },

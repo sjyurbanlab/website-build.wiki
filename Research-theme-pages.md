@@ -2,6 +2,9 @@ All of the research themes are written in `mdx`. Each theme has its own dedicate
 
 > /src/pages/research-themes/[filename].mdx
 
+Content that can be updated
+- research themes
+
 Please update this file according to the `mdx` api as documented.
 
 ## Important note to create / update the name of / delete a research theme

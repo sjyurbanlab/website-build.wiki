@@ -16,7 +16,32 @@ Content that can be updated
       // "Dr. Jiyun Song", "Dachuan Shi"
     ],
     "link": <optional-string>, // "https://google.com"
-    "eventPeriodStart": <date>, // "
+    "eventPeriodStart": <optional-date>, // "2020-09-05T02:00:00.000Z"  (only the day, month, and year will be shown, so the time doesn't matter)
+    "eventPeriodEnd": <optional-date>, // "2020-09-05T02:00:00.000Z"
+    "logos": [
+      <optional> array of <string>
+      // "https://sjyurbanlab.github.io/website-assets/...", "https://sjyurbanlab.github.io/website-assets/..."
+    ]
+    "photos": [
+      <optional> array of <string>
+      // "https://sjyurbanlab.github.io/website-assets/...", "https://sjyurbanlab.github.io/website-assets/..."
+    ],
+    "publishableResults": [
+      <optional> array of
+      {
+        "name": <string>, // "Novel Understanding ..."
+        "date": <date>, // "2020-09-05T02:00:00.000Z"
+        "authors": [
+          <optional> array of <string>
+          // "Dr. Song", "Dachuan Shi"
+        ],
+        "link": <optional-string>, // "https://google.com"
+        "externalCollaborators: [
+          <optional> array of <string>
+          // "University of Surrey", "Dr. Anthony", "HKU Faculty of Business"
+        ],
+      }
+    ]
   }
 }
 ```

@@ -2,14 +2,16 @@ The members page provides information about the members who are working, or had 
 - key members (with a lot more detailed information and a dedicated section built using React components) written in `json`
 - affiliated members (with minimal information) collectively written in `mdx`
 
-> /src/assets/data/members/lab-lead.json // for Dr. Song
-> /src/assets/data/members/member-groups.json // for key members separated into groups
-> /src/components/members/OtherMembers.mdx // for affiliated members
+> /src/assets/data/members/lab-lead.json
+
+> /src/assets/data/members/member-groups.json
+
+> /src/components/members/OtherMembers.mdx
 
 Content that can be updated
-- lab lead
-- key member groups
-- other members
+- lab lead (for Dr. Song)
+- key member groups (for key members)
+- other members (for other members)
 
 ### Lab lead
 ```

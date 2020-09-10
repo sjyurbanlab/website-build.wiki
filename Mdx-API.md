@@ -170,4 +170,4 @@ For web developers familiar with react, it is possible to add more react compone
 
 All of the react components stored here can be exported in their relevant directory `index.ts`. Then everything in `/src/components/mdx/index.ts` gets imported into an `MDXProvider` component provided by the `gatsby-plugin-mdx` library such that declarative component calls can be used in any `mdx` file.
 
-If mutations have been made to these components, please write the appropriate documentation in the Components section above in this wiki page.
+**If mutations have been made to these components, please write the appropriate documentation in the [Components](#components) section above in this wiki page.**

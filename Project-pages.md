@@ -1,8 +1,8 @@
 All of the projects are written in `mdx`. Each project has its own dedicated page that can be found under
 
-> /src/pages/projects/past-projects/[filename].mdx
-
 > /src/pages/projects/ongoing-projects/[filename].mdx
+
+> /src/pages/projects/past-projects/[filename].mdx
 
 Content that can be updated
 - ongoing projects

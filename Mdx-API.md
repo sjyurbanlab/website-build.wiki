@@ -1,7 +1,21 @@
 This is a compilation of the API of every available react component that can be used in writing `mdx` pages. Pay close attention to the data type, and `Required` column while using any of these components. Each component's documentation includes its API, and 1 to 2 examples.
 
 # Table of Contents
-
+- [General Notes](#general-notes)
+  * [Special Data Types](#special-data-types)
+  * [Attributes ordering](#attributes-ordering)
+- [Components](#components)
+  * [Title and SubTitle](#title-and-subtitle)
+    + [`Title`](#-title-)
+    + [`SubTitle`](#-subtitle-)
+  * [Image](#image)
+    + [`Image`](#-image-)
+  * [Spacers](#spacers)
+    + [`Section`](#-section-)
+  * [Interactive Components](#interactive-components)
+    + [`Button`](#-button-)
+    + [`Link`](#-link-)
+    + [`VideoPlayer`](#-videoplayer-)
 
 # General Notes
 ## Special Data Types

@@ -5,7 +5,7 @@ All of the research themes are written in `mdx`. Each theme has its own dedicate
 Content that can be updated
 - research themes
 
-Please update this file according to the `mdx` [api](https://github.com/sjyurbanlab/website-build/wiki/Mdx-API) as documented.
+Please update these files according to the `mdx` [api](https://github.com/sjyurbanlab/website-build/wiki/Mdx-API) as documented.
 
 ## Important note to create / update the name of / delete a research theme
 Do not create / update the filename of / delete any `mdx` pages in this directory. If this is absolutely necessary, please contact a web developer, or [Sean](mailto:seanchok@gmail.com), the original programmer who created this site.

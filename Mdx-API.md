@@ -3,7 +3,7 @@ This is a compilation of the API of every available react component that can be 
 # Table of Contents
 - [General Notes](#general-notes)
   * [Special Data Types](#special-data-types)
-  * [Attributes ordering](#attributes-ordering)
+  * [Attributes Ordering](#attributes-ordering)
 - [Components](#components)
   * [Title and SubTitle](#title-and-subtitle)
   * [Image](#image)
@@ -16,7 +16,7 @@ There are some special data types that require additional attention, and researc
 1. `CSSProperties`
 This is supposed to be a special javascript `object` written according to the [css api](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties_Reference). CSS (Cascading style sheets) as the name suggests is a method for web developers to style html. It is important to study and understand what it is before writing any `CSSProperties`
 
-## Attributes ordering
+## Attributes Ordering
 The attributes do not need to be ordered like the way the tables below look like. For example:
 
 ```jsx

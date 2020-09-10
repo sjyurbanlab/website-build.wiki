@@ -17,5 +17,14 @@ Please update these files according to the `mdx` [api](https://github.com/sjyurb
 Each project `mdx` file has a frontmatter section containing the key details of the project.
 
 ```
+---
+title: <string> // Synergistic effects of facial masks and respirators on human thermal, dermal, and respiratory regulations
+fundingBody: <optional-string> // HKU Faculty of Engineering COVID-19 Action Seed Funding
+fundingAmount: <optional-string> // 120,000 HKD
+investigators: <optional-string> // Dr. Jiyun Song (PI)
+projectStart: <optional-string> // 2020-08-01
+projectEnd: <optional-string> // 2021-07-31
+---
 
+// note that the <string>s have no double quotes here
 ```

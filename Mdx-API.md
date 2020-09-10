@@ -15,7 +15,7 @@ There are 2 kinds of title-text available for use: the `Title` which should only
 Name | Required | Type | Default | Description
 --- | --- | --- | --- | ---
 center | false | boolean | false | Horizontally center the title text
-style | false | CSSProperties | null | Additional css properties applied to the html `<p>` tag.
+style | false | CSSProperties | | Additional css properties applied to the html `<p>` tag.
 
 Examples:
 ```jsx
@@ -32,7 +32,7 @@ Examples:
 Name | Required | Type | Default | Description
 --- | --- | --- | --- | ---
 center | false | boolean | false | Horizontally center the title text
-style | false | CSSProperties | null | Additional css properties applied to the html `<p>` tag.
+style | false | CSSProperties | | Additional css properties applied to the html `<p>` tag.
 
 Examples:
 ```jsx

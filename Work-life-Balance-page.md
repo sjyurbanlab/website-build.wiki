@@ -1,8 +1,8 @@
-All of the research themes are written in `mdx`. Each theme has its own dedicated page that can be found under
+The work-life balance page is written in `mdx`. The relevant file can be found as
 
-> /src/pages/research-themes/[filename].mdx
+> /src/pages/team-activities/fun.mdx
 
 Content that can be updated
-- research themes
+- work-life balance
 
-Please update these files according to the `mdx` [api](https://github.com/sjyurbanlab/website-build/wiki/Mdx-API) as documented.
+Please update the file according to the `mdx` [api](https://github.com/sjyurbanlab/website-build/wiki/Mdx-API) as documented.

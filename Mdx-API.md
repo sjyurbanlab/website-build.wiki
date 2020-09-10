@@ -9,6 +9,7 @@ This is a compilation of the API of every available react component that can be 
   * [Image](#image)
   * [Spacers](#spacers)
   * [Interactive Components](#interactive-components)
+- [Adding more Components](#adding-more-components)
 
 # General Notes
 ## Special Data Types
@@ -159,3 +160,12 @@ Examples:
 
 <VideoPlayer url={"https://www.youtube.com/watch?v=LXb3EKWsInQ&ab_channel=Jacob%2BKatieSchwarz"} volume={0.5} muted loop />
 ```
+
+# Adding more Components
+For web developers familiar with react, it is possible to add more react components that can be used in writing `mdx` content. There are 2 directories that store these components.
+
+> /src/components/generic/app
+
+> /src/components/mdx
+
+All of the react components stored here can be exported in their relevant directory `index.ts`. Then everything in `/src/components/mdx/index.ts` gets imported into an `MDXProvider` component provided by the `gatsby-plugin-mdx` library such that declarative component calls can be used in any `mdx` file.

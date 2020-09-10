@@ -19,10 +19,11 @@ The attributes do not need to be ordered like the way the tables below look like
 ```
 These 2 use cases for `Title` are essentially identical.
 
-# Title and SubTitle
+# Components
+## Title and SubTitle
 There are 2 kinds of title-text available for use: the `Title` which should only be used once per page, at the very top; and the `SubTitle` which should be used whenever a new section of the page is written.
 
-## `Title`
+### `Title`
 Name | Required | Type | Default | Description
 --- | --- | --- | --- | ---
 center | false | boolean | false | Horizontally center the title text
@@ -39,7 +40,7 @@ Examples:
 <Title style={{color: 'red'}}>A Red-colored Title</Title>
 ```
 
-## `SubTitle`
+### `SubTitle`
 Name | Required | Type | Default | Description
 --- | --- | --- | --- | ---
 center | false | boolean | false | Horizontally center the title text
@@ -54,10 +55,10 @@ Examples:
 <SubTitle style={{backgroundColor: 'blue'}}>A Subtitle with a blue background</SubTitle>
 ```
 
-# Image
+## Image
 The image component is a block level component that is able to handle sensible dimensions by passing a semantically-designed size attribute.
 
-## `Image`
+### `Image`
 Name | Required | Type | Default | Description
 --- | --- | --- | --- | ---
 src | true | string | | Image url
@@ -80,5 +81,74 @@ Examples:
 
 <Image src={"https://sjyurbanlab.github.io/website-assets/..."} alt={"building sketch"} center size={"small"} />
 
-<Image src={"https://sjyurbanlab.github.io/website-assets/..."} alt={"building sketch"} size={"extra large"} center rounded fallbackSrc={"https://sjyurbanlab.github.io/website-assets/..."}/>
+<Image src={"https://sjyurbanlab.github.io/website-assets/..."} alt={"building sketch"} size={"extra large"} center rounded fallbackSrc={"https://sjyurbanlab.github.io/website-assets/..."} />
+```
+
+## Spacers
+### `Section`
+This applies some vertical spacing in the form of a top margin. It also applies a little bit of spacing for each block level child component inside.
+Name | Required | Type | Default | Description
+--- | --- | --- | --- | ---
+className | false | string | | Additional class names applied to the html `<div>` tag
+largerSpacing | false | boolean | false | Provide 50% more vertical spacing when set to `true`
+
+**Note that this component cannot be used in the `OtherMembers.mdx` file.**
+
+Examples:
+```
+<Section>
+  Some other pieces of content can be written here.
+</Section>
+
+<Section largerSpacing>
+  There is now more spacing on top of me.
+</Section>
+```
+
+## Interactive Components
+### `Button`
+An emerald green button is rendered. This component should be rarely used as there is rarely a need for buttons in pages with static content only.
+
+Name | Required | Type | Default | Description
+--- | --- | --- | --- | ---
+className | false | string | | Additional class names applied to the html `<button>` tag
+shouldOverrideClassName | false | boolean | false | Determines if the provided `className` should completely override the underlying `className` (this action is a bit more dangerous in terms of css styling)
+
+Examples:
+```jsx
+<Button>Click me, but I don't really do anything</Button>
+
+<Button className={"block mx-auto"}>By using tailwindcss classes, I am now centered horizontally</Button>
+```
+
+### `Link`
+A cobalt blue hyperlink to open a new tab in the browser (default behavior).
+
+Name | Required | Type | Default | Description
+--- | --- | --- | --- | ---
+className | false | string | | Additional class names applied to the html `<a>` tag
+shouldOverrideClassName | false | boolean | false | Determines if the provided `className` should completely override the underlying `className` (this action is a bit more dangerous in terms of css styling)
+shouldOpenNewTab | false | boolean | true | Determines if a new tab should be opened for the link
+
+### `VideoPlayer`
+A video player that is compatible with most video providers like youtube and vimeo. The video aspect ratio has been set to a hard constraint of 16:9, and the width adjusts itself sensibly according to the screen size. The API is inherited from `ReactPlayerProps` in the powerful `react-player` library used for this component. For a full list of available attributes, please see their [official documentation](https://www.npmjs.com/package/react-player).
+
+Some of the most important attributes are provided here.
+
+Name | Required | Type | Default | Description
+--- | --- | --- | --- | ---
+url | true | string | | The url of a video or song to play
+playing | false | boolean | false | Should pause or play the media
+loop | false | boolean | false | Should loop the media
+controls | false | boolean | true | Should display native player controls (based on video source)
+volume | false | number, or `null` | `null` | Set the volume of the player, between `0` and `1` (`null` uses default volume on all players; that means its usually 100% volume)
+muted | false | boolean | false | Mute the player (only works if `volume` is set)
+
+**Note that the original `controls` attribute in the library defaults to `false`, but it has been set to `true` for ease of usability for this website.**
+
+Examples:
+```jsx
+<VideoPlayer url={"https://www.youtube.com/watch?v=LXb3EKWsInQ&ab_channel=Jacob%2BKatieSchwarz"} />
+
+<VideoPlayer url={"https://www.youtube.com/watch?v=LXb3EKWsInQ&ab_channel=Jacob%2BKatieSchwarz"} volume={0.5} muted loop />
 ```

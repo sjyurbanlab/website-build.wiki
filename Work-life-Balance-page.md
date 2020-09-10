@@ -1,4 +1,4 @@
-The work-life balance page is written in `mdx`. The relevant file can be found as
+The work-life balance page is written in `mdx`. This page serves as a quick getaway for the lab to post some interesting stories, etc. The relevant file can be found as
 
 > /src/pages/team-activities/fun.mdx
 

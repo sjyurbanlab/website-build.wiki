@@ -12,6 +12,8 @@ Note that the `[filename]` is going to be part of the url of the site.
 
 Please update these files according to the `mdx` [api](https://github.com/sjyurbanlab/website-build/wiki/Mdx-API) as documented.
 
+It is possible to create as many project pages as necessary.
+
 ### mdx frontmatter
 
 Each project `mdx` file has a frontmatter section containing the key details of the project.

@@ -6,16 +6,9 @@ This is a compilation of the API of every available react component that can be 
   * [Attributes ordering](#attributes-ordering)
 - [Components](#components)
   * [Title and SubTitle](#title-and-subtitle)
-    + [`Title`](#-title-)
-    + [`SubTitle`](#-subtitle-)
   * [Image](#image)
-    + [`Image`](#-image-)
   * [Spacers](#spacers)
-    + [`Section`](#-section-)
   * [Interactive Components](#interactive-components)
-    + [`Button`](#-button-)
-    + [`Link`](#-link-)
-    + [`VideoPlayer`](#-videoplayer-)
 
 # General Notes
 ## Special Data Types

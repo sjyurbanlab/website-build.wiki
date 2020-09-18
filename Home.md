@@ -47,7 +47,7 @@ Gatsby has been chosen as the main engine for reading React components to genera
 - provides a powerful plugin for writing `mdx` pages, and converting these to html files
   - `mdx` is extremely useful for content creators, they can now focus more on content, and less on the intricacies of React (let alone web technologies)
 
-Gatsby does come with several problems that may impact major upgrades in the future. Some problems include
+Gatsby does come with several problems that may impact major upgrades in the future. Some problems include:
 - a large dependency tree due to the need for various plugins
   - introduces maintainability and stability issues
   - a lot of security issues identifiable by Github / NPM may appear

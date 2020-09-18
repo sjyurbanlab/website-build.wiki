@@ -162,12 +162,10 @@ Examples:
 ```
 
 # Adding more Components
-For web developers familiar with react, it is possible to add more react components that can be used in writing `mdx` content. There are 2 directories that store these components.
+For web developers familiar with react, it is possible to add more react components that can be used in writing `mdx` content.
 
 > /src/components/generic/app
 
-> /src/components/mdx
-
-All of the react components stored here can be exported in their relevant directory `index.ts`. Then everything in `/src/components/mdx/index.ts` gets imported into an `MDXProvider` component provided by the `gatsby-plugin-mdx` library such that declarative component calls can be used in any `mdx` file.
+All of the react components stored in `/generic/app` are exported in their relevant directory `index.ts`. Then everything in `/src/components/mdx/index.ts` gets imported into an `MDXProvider` component provided by the `gatsby-plugin-mdx` library such that declarative component calls can be used in any `mdx` file.
 
 **If mutations have been made to these components, please write the appropriate documentation in the [Components](#components) section above in this wiki page.**

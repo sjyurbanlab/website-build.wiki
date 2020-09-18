@@ -1,4 +1,4 @@
-This page describes the project directory hierarchy, used to manage various files that build various sections of the website.
+This page describes the site's project directory hierarchy, used to manage various files that build various sections of the website.
 
 ## Source code `/src`
 All written source code is put into `/src` directory, which has a plethora of sub-directories.
@@ -17,7 +17,7 @@ The `/others` directory contains even more sub-directories implementing content-
 
 The `/layout` directory contains a `PageContainer` (for implementing a viewport sensitive page container), and an `SEO` (for implementing site metadata configurable for each page using `react-helmet`).
 
-The `/mdx` directory contains additional components (usable in `mdx` files) that are kept separate from the `/generic/app`.
+The `/mdx` directory imports React components from `/generic/app`, and exports them to be used by the `MDXProvider`.
 
 The 
 

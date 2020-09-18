@@ -134,9 +134,16 @@ A cobalt blue hyperlink to open a new tab in the browser (default behavior).
 
 Name | Required | Type | Default | Description
 --- | --- | --- | --- | ---
+href | true | string | | Hyperlink url
 className | false | string | | Additional class names applied to the html `<a>` tag
-shouldOverrideClassName | false | boolean | false | Determines if the provided `className` should completely override the underlying `className` (this action is a bit more dangerous in terms of css styling)
 shouldOpenNewTab | false | boolean | true | Determines if a new tab should be opened for the link
+
+Examples:
+```jsx
+<Link href={'https://google.com'}>Open Google in a new tab</Link>
+
+<Link href={'https://google.com'} shouldOpenNewTab={false}>Open Google in current tab</Link>
+```
 
 ### `VideoPlayer`
 A video player that is compatible with most video providers like youtube and vimeo. The video aspect ratio has been set to a hard constraint of 16:9, and the width adjusts itself sensibly according to the screen size. The API is inherited from `ReactPlayerProps` in the powerful `react-player` library used for this component. For a full list of available attributes, please see their [official documentation](https://www.npmjs.com/package/react-player).

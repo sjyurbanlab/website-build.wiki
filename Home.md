@@ -37,6 +37,8 @@ In the ensuing documentation for all of the components using `json` for data, `<
 ## Developer Information
 This website is powered by Gatsby and React, styled with TailwindCSS, hosted using Github Pages, and managed at Github. It is integrated with a fundamental CI/CD setup that automatically deploys once a new commit is added to the `master` branch of this `website-build` repository. Website assets like images and pdf documents are hosted on the `website-assets` repository, which takes advantage of Github Pages as a rather powerful global cdn service providing static files to any web browser.
 
+See this [site's project directory hierarchy](https://github.com/sjyurbanlab/website-build/wiki/Site-Project-Directory-Hierarchy).
+
 ### Gatsby and React
 Gatsby has been chosen as the main engine for reading React components to generate static html files that can be served by Github Pages. Some advantages it provides include:
 - out-of-the-box html file generation with a simple `gatsby build` command

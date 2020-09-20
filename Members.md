@@ -2,16 +2,28 @@ The members page provides information about the members who are working, or had 
 - key members (with a lot more detailed information and a dedicated section built using React components) written in `json`
 - affiliated members (with minimal information) collectively written in `mdx`
 
+**Present Members**
+
 > /src/assets/data/members/lab-lead.json
 
 > /src/assets/data/members/member-groups.json
 
 > /src/components/members/OtherMembers.mdx
 
+**Alumni**
+
+> /src/assets/data/members/alumnus-groups.json
+
+> /src/components/members/OtherAlumni.mdx
+
 Content that can be updated
-- lab lead (for Dr. Song)
-- key member groups (for key members)
-- other members (for other members)
+- present members
+  - lab lead (for Dr. Song)
+  - key member groups (for key members)
+  - other members (for other members)
+- alumni
+  - member groups
+  - other members
 
 ### Lab lead
 ```
@@ -22,7 +34,8 @@ Content that can be updated
   "lastName": <string>, // "Song"
   "salutation": <string>, // "Prof./Dr."
   "position": <string>, // "Lab Lead"
-  "email": <stirng>, //"jsong90@hku.hk"
+  "email": <string>, //"jsong90@hku.hk"
+  "cv": <optional-string>, // "https://sjyurbanlab.github.io/website-assets/..."
   "introduction": [
     array of <string>
     // "Dr. Song is ...", "She is also ..."
@@ -47,7 +60,7 @@ Content that can be updated
 }
 ```
 
-### Key member groups
+### Key member groups / Key alumni
 ```
 // member-groups.json file
 {
@@ -82,7 +95,7 @@ Content that can be updated
 }
 ```
 
-### Other members
+### Other members (Present and Alumni)
 ```mdx
 // OtherMembers.mdx
 <SubTitle>Other Affiliated Members</SubTitle>

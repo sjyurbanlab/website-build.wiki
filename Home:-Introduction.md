@@ -28,7 +28,7 @@ Content that can be updated
 This refers to the 3 images that appear as a set of photo collage.
 ```
 "images": {
-  "image1": <string>, // "https://sjhttps://sjyurbanlab.github.io/website-assets/home/introduction/hong-kong-day.jpg"
+  "image1": <string>, // "https://sjyurbanlab.github.io/website-assets/home/introduction/hong-kong-day.jpg"
   "image2": <string>,
   "image3": <string>
 }

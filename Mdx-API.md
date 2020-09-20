@@ -103,7 +103,7 @@ largerSpacing | false | boolean | false | Provide 50% more vertical spacing when
 **Note that this component cannot be used in the `OtherMembers.mdx` file.**
 
 Examples:
-```
+```jsx
 <Section>
   Some other pieces of content can be written here.
 </Section>

@@ -62,7 +62,7 @@ Content that can be updated
 
 ### Key member groups / Key alumni
 ```
-// member-groups.json file
+// member-groups.json or alumnus-groups.json file
 {
   "Key Research Members: { // group name (this name will be rendered as a subtitle on the page)
     "1": { // unique id
